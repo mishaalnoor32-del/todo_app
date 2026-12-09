@@ -1,26 +1,4 @@
-// lib/models/task.dart
-//
-// This is the DATA MODEL that Hive will store.
-//
-// -------------------------------------------------------------------------
-// LECTURE NOTE: How Hive storage works
-// -------------------------------------------------------------------------
-// Hive is a lightweight, pure-Dart NoSQL database. It doesn't store rows in
-// tables like SQL — it stores plain Dart OBJECTS in "Boxes" (think of a Box
-// as a persistent Map<key, value> saved to disk as a binary file).
-//
-// Because Hive stores raw binary data (not JSON, not SQL rows), it needs to
-// know exactly how to convert our Task object <-> bytes. That conversion
-// logic is called a TypeAdapter, and instead of writing it by hand, we let
-// code generation create it for us using annotations:
-//
-//   @HiveType(typeId: X)   -> marks this class as storable, gives it a
-//                              unique ID so Hive can tell types apart on disk
-//   @HiveField(N)          -> marks each property and assigns it a field
-//                              index (used inside the binary format)
-//   extends HiveObject     -> gives us convenient .save() and .delete()
-//                              methods directly on the object instance
-// -------------------------------------------------------------------------
+
 
 import 'package:hive/hive.dart';
 
